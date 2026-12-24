@@ -161,7 +161,7 @@ export default function Events() {
             Sunday, 24th January 2027
           </p>
           <p className="text-[#8B2635] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
-            <b> Mehendi -</b> 3:15 am <br />
+            <b> Mehendi -</b> 3:15 pm <br />
             <b> Bhaat -</b> 5:15 pm
           </p>
           <p className="text-[#8B2635] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
