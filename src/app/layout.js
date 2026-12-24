@@ -13,12 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata= {
-  metadataBase: new URL("https://mahekandharshvardhan-new.vercel.app/"),
+  metadataBase: new URL("https://mahekandharshvardhan-bride.vercel.app/"),
 
   openGraph: {
     title: "Mahek & Harshvardhan",
     description: "A beautiful new chapter unfolds - and we'd love to have you there",
-    url: "https://mahekandharshvardhan-new.vercel.app/",
+    url: "https://mahekandharshvardhan-bride.vercel.app/",
     siteName: "InviteArc",
     images: [
       {
@@ -39,7 +39,7 @@ export const metadata= {
   },
 
  other: {
-    "og:image:secure_url": "https://mahekandharshvardhan-new.vercel.app/og.jpg",
+    "og:image:secure_url": "https://mahekandharshvardhan-bride.vercel.app/og.jpg",
     "og:image:type": "image/jpg",
   },
 };

@@ -81,10 +81,7 @@ export default function Events() {
         The Wedding Festivities ~
       </h2>
 
-      {/* <h2 className="text-white bg-[#BC610A] playfair-display text-[18px] md:text-xl lg:text-[30px] mt-5 border px-6 py-2 rounded-xl">
-        Saturday, 23rd January 2027
-      </h2> */}
-
+     
       <div className="relative w-full md:w-2/3 mt-12 rounded-[10px] overflow-hidden min-h-[460px] md:min-h-[750px] lg:min-h-[850px]">
         {/* Background Image */}
         <div className="absolute inset-0">
@@ -95,20 +92,11 @@ export default function Events() {
           />
         </div>
 
-        {/* Top Image */}
-        {/* <Reveal from="top" className="relative z-10">
-          <img
-            src="/assets/sangeet_top.png"
-            alt="Wedding Logo"
-            className="w-full h-auto block"
-          />
-        </Reveal> */}
+       
 
         {/* Content .*/}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-36 md:pt-100">
-          {/* <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
-            Tilak & Sangeet
-          </h2> */}
+        
           <h2 className="text-[#f0d9a4] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-12 font-semibold text-center">
 
             Glitter & <br/>Grooves
@@ -173,15 +161,15 @@ export default function Events() {
             Sunday, 24th January 2027
           </p>
           <p className="text-[#8B2635] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
-            <b> Mehendi -</b> 11:15 am <br />
-            <b> Bhaat -</b> 1:15 pm
+            <b> Mehendi -</b> 3:15 am <br />
+            <b> Bhaat -</b> 5:15 pm
           </p>
           <p className="text-[#8B2635] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
-            14th Floor, Ekta Residency <br />
-            174/A Maniktala Main Road
+            Hindusthan Club <br />
+            Sarat Bose Road
           </p>
           <a
-            href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
+            href="https://maps.app.goo.gl/FHj2pubegxVpiJDm6"
             className="text-[#8B2635] underline md:text-sm text-[15px] playfair-display text-center"
             target="_blank"
           >
@@ -262,7 +250,7 @@ export default function Events() {
         </div>
 
         {/* Content */}
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-34 md:pt-60 lg:pt-100">
+        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-40 md:pt-60 lg:pt-100">
           {/* <h2 className="text-[#5A5B33] great-vibes-regular text-[30px] md:text-3xl lg:text-[40px] leading-tight font-semibold">
             Wedding
           </h2> */}
@@ -274,10 +262,16 @@ export default function Events() {
             Tuesday, 26th January 2027
           </p>
 
-          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg text-center mt-2">
-            <b>Baraat -</b> 4:15 pm
+          {/* <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg text-center mt-2">
+            <b>Varmala -</b> 4:15 pm
+          </p> */}
+
+           <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
+            <b> Baraat Swagat -</b> 5:15 pm <br />
+            <b> Reception  -</b> 6:15 pm
+           
           </p>
-          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-2 text-center leading-4">
+          {/* <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-2 text-center leading-4">
             Ground Floor, Ekta Residency <br />
             174/A Maniktala Main Road
           </p>
@@ -287,14 +281,11 @@ export default function Events() {
             target="_blank"
           >
             See the route
-          </a>
+          </a> */}
 
-          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg text-center mt-2">
-            {/* <b>Varmala -</b> 4:15 pm */}
-             <b>Reception -</b> 7:15 pm
-          </p>
+          
 
-          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-2 text-center leading-4">
+          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
             The Maple, P.C. Chandra <br /> Gardens, E.M. Byepass
           </p>
 

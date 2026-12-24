@@ -18,13 +18,13 @@ export default function LadkeDetails() {
         </p>
         <div className="mt-8 text-center">
           <h2 className="text-[#BC610A] italianno-regular text-center mt-0 md:text-6xl text-[54px] lg:text-[60px] leading-tight font-bold">
-            Harshvardhan
+              Mahek
           </h2>
           <p className="text-[#BC610A] playfair-display lg:text-[30px] md:text-2xl text-[16px] mt-2">
-            (Grandson of Smt. Rani Devi & Late Shri Nand Kishore Mishra)
+              (Granddaughter of Smt. Usha & Late Shri Dilip Kumar Khemka)
           </p>
           <p className="text-[#BC610A] playfair-display lg:text-[30px] md:text-2xl mt-2 text-[16px]">
-            (Son of Smt. Radha & Shri Arun Kumar Mishra)
+       (Daughter of Smt. Shradha & Shri Kshitij Khemka)
           </p>
 
           <h2 className="text-[#BC610A] italianno-regular text-center text-[54px] md:text-6xl lg:text-[60px] leading-tighter mt-2 font-bold">
@@ -32,13 +32,13 @@ export default function LadkeDetails() {
               And
             </span>
             <br />
-            Mahek
+            Harshvardhan
           </h2>
           <p className="text-[#BC610A] playfair-display lg:text-[30px] md:text-2xl text-[16px]">
-            (Granddaughter of Smt. Usha & Late Shri Dilip Kumar Khemka)
+           (Grandson of Smt. Rani Devi & Late Shri Nand Kishore Mishra)
           </p>
           <p className="text-[#BC610A] playfair-display lg:text-[30px] md:text-2xl mt-2 text-[16px]">
-            (Daughter of Smt. Shradha & Shri Kshitij Khemka)
+          (Son of Smt. Radha & Shri Arun Kumar Mishra)
           </p>
 
           <p className="text-[#BC610A] playfair-display lg:text-[30px] md:text-2xl mt-4 text-[17px]">
