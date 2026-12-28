@@ -36,7 +36,7 @@ export default function HeroSection() {
               </p>
               <p className="text-[14px] md:text-2xl text-[#BC610A] playfair-display text-center mt-2">
                 परम पूज्य संत गुरु जन एवं पितृ <br />
-                देवताओ को शुभाशीर्वाद। <br />
+                देवताओ के शुभाशीर्वाद। <br />
               </p>
             </div>
 
