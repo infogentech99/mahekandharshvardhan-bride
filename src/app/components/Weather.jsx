@@ -47,11 +47,7 @@ export default function Weather() {
         
         </div>
       </div>
-       <img
-            src="/assets/rajdhani_logo.png"
-            className="w-1/2 object-fill"
-            alt=""
-          />
+      
     </section>
   );
 }
